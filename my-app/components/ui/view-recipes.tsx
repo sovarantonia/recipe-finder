@@ -109,7 +109,7 @@ const styles = StyleSheet.create({
     paddingVertical: 8
   },
   button: {
-    backgroundColor: '#f44336',
+    backgroundColor: '#783495ff',
     paddingVertical: 12,
     paddingHorizontal: 24,
     borderRadius: 8,
@@ -119,7 +119,7 @@ const styles = StyleSheet.create({
     width: 220,
   },
   buttonPressed: {
-    backgroundColor: 'rgba(244, 67, 54, 0.8)',
+    backgroundColor: '#783495b0',
   },
   buttonText: {
     color: '#fff',

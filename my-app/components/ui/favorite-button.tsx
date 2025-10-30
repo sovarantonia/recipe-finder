@@ -18,7 +18,7 @@ export default function FavoriteButton({ recipe }: { recipe: RecipeItem }) {
             <Ionicons
                 name={isFavorite(recipe) ? 'heart' : 'heart-outline'}
                 size={24}
-                color={isFavorite(recipe) ? '#E63946' : '#555'}
+                color={isFavorite(recipe) ? '#783495ff' : '#555'}
                 hitSlop={10}
             />
         </Pressable>
